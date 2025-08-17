@@ -1,0 +1,35 @@
+{
+  "name": "is-jwt-token",
+  "version": "1.0.0",
+  "description": "A lightweight utility to validate JWT token format",
+  "main": "index.js",
+  "keywords": [
+    "jwt",
+    "json-web-token",
+    "validation",
+    "token",
+    "auth",
+    "authentication",
+    "security",
+    "validator",
+    "format"
+  ],
+  "author": "Rakesh Bisht",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raksbisht/is-jwt-token.git"
+  },
+  "bugs": {
+    "url": "https://github.com/raksbisht/is-jwt-token/issues"
+  },
+  "homepage": "https://github.com/raksbisht/is-jwt-token#readme",
+  "engines": {
+    "node": ">=10.0.0"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
